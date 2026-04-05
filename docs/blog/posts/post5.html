@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>AxelBase | Hz to RPM Converter</title>
+        <link rel="icon" href="../../AxelLab-Logo.ico" />
+
+        <link 
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+
+        <link href="../../_app/immutable/entry/start.IPDuShIf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B_BMzH6a.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/gm8zn5rV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/_qYhFG4K.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.D4_7Zvsw.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/0beHYgAA.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BEkiEK6N.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DuGwW3zE.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.COjQiQjm.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D29zU71X.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DoocCcjZ.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/8.C5oF_PtN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C3JJ3gQZ.js" rel="modulepreload">
+		<!--1li990r--><meta name="description" content="Learn about synchronous speed, how slip affects actual motor RPM, and why precise Hz to RPM conversion helps diagnose performance issues."/> <meta property="og:title" content="Synchronous Speed and Real-World Slip | Hz to RPM Converter"/> <meta property="og:description" content="Learn about synchronous speed, how slip affects actual motor RPM, and why precise Hz to RPM conversion helps diagnose performance issues."/> <meta property="og:url" content="../../blog/posts/post5"/> <meta property="og:type" content="article"/> <meta name="twitter:card" content="summary_large_image"/><!----><title>Synchronous Speed and Real-World Slip | Hz to RPM Converter</title>
+		<link href="../../_app/immutable/assets/0.DbUQ8OLg.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/8.BJbI0Q3h.css" rel="stylesheet">
+    </head>
+    <body>
+        <div style="display: contents"><!--[--><!--[0--><!--[--><header class="custom-navbar sticky-top svelte-12qhfyh"><nav class="container d-flex justify-content-between align-items-center py-3 bubbly-nav shadow-sm svelte-12qhfyh"><div class="d-flex align-items-center gap-3"><a href="../../" class="d-flex align-items-center text-decoration-none"><img src="../../AxelLab-Logo.ico" alt="Logo" style="height: 40px;" class="me-2"/> <span class="fw-bold fs-3 brand-text svelte-12qhfyh">AxelBase</span></a> <div class="position-relative ms-2"><button class="bmac-button d-flex align-items-center gap-2 text-white border-0 px-4 py-2 svelte-12qhfyh" aria-label="Support options"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="d-none d-sm-inline fw-semibold">Buy me a Coffee</span></button> <!--[-1--><!--]--></div></div> <ul class="nav-links d-none d-lg-flex align-items-center gap-4 m-0 list-unstyled"><li><a class="nav-link-custom svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#how-to-use">How to Use</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../blog">Blog</a></li></ul></nav></header> <main><!--[--><!--[--><div class="container fade-in post-layout svelte-1li990r"><div class="breadcrumbs svelte-1li990r"><a href="../../blog" class="svelte-1li990r">Blog</a> <span class="svelte-1li990r">/</span> <p class="svelte-1li990r">Synchronous Speed and Real-World Slip</p></div> <article class="prose svelte-1li990r"><h1 class="svelte-1li990r">Synchronous Speed and Real-World Slip</h1> <p class="post-meta svelte-1li990r">Published: April 05, 2026</p> <p class="svelte-1li990r">Every induction motor has a theoretical synchronous speed determined by the supply frequency and the number of poles. The formula for synchronous speed in RPM is one hundred twenty times the frequency in Hertz divided by the number of poles. For a two pole motor at sixty Hertz, the synchronous speed is three thousand six hundred RPM.</p> <p class="svelte-1li990r">In reality, motors never run exactly at synchronous speed under load. The difference between synchronous speed and actual rotor speed is called slip. Slip is necessary for the motor to produce torque. Typical full load slip ranges from one to five percent depending on motor size and design.</p> <h2 class="svelte-1li990r">Calculating Real Operating Speed</h2> <p class="svelte-1li990r">When setting up a drive, technicians often start with the desired output speed and work backwards to the required frequency. Our converter helps by showing the exact relationship. If a process needs one thousand seven hundred twenty five RPM from a four pole motor, the converter quickly shows the approximate frequency needed, while also reminding the user that some slip will occur.</p> <p class="svelte-1li990r">Monitoring slip over time is an excellent way to detect developing problems. Increased slip can indicate worn bearings, misalignment, or excessive load. By converting measured frequency to expected synchronous speed and comparing it with actual tachometer readings, maintenance teams can identify issues early.</p> <h2 class="svelte-1li990r">Using the Converter for Diagnosis</h2> <p class="svelte-1li990r">The live bidirectional feature makes diagnosis faster. A technician can enter the drive frequency and see the theoretical synchronous RPM. Then they measure actual speed and calculate the percentage slip. Consistent use of five decimal places ensures even small changes in slip are noticeable.</p> <p class="svelte-1li990r">This level of precision is particularly useful when trending motor performance. Over weeks or months, a gradual increase in slip at the same frequency setting can signal the need for maintenance before a failure occurs. The converter becomes a valuable part of a predictive maintenance program.</p> <h2 class="svelte-1li990r">Practical Field Tips</h2> <p class="svelte-1li990r">When working with older motors or those operating in harsh environments, actual slip may be higher than nameplate values. The converter allows quick what if calculations to understand how frequency adjustments will affect real world speed. This helps operators maintain process output even when motors are not performing at ideal efficiency.</p> <p class="svelte-1li990r">Understanding the difference between synchronous speed and actual RPM, combined with accurate conversion tools, gives technicians greater confidence when commissioning, troubleshooting, and optimizing motor driven systems. The tool supports both quick daily checks and detailed performance analysis.</p></article></div><!--]--><!--]--></main> <footer class="custom-footer relative py-4 svelte-12qhfyh"><div class="container"><div class="bubbly-footer shadow-sm d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small px-4 py-3 svelte-12qhfyh"><p class="m-0">© 2026 AxelBase Hz to RPM Converter</p> <div class="d-flex gap-4 mt-2 mt-md-0"><a href="../../privacy" class="text-decoration-none footer-link svelte-12qhfyh">Privacy Policy</a> <a href="../../terms" class="text-decoration-none footer-link svelte-12qhfyh">Terms &amp; Conditions</a></div></div></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_b93mqi = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/hz-rpm-converter"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.IPDuShIf.js"),
+						import("../../_app/immutable/entry/app.D4_7Zvsw.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+
+        <script 
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous">
+        </script>
+    </body>
+</html>

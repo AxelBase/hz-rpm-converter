@@ -1,0 +1,38 @@
+/* src/app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --brand-orange: #FFA420;
+    --brand-orange-hover: #e8931a;
+    --brand-light-orange: #fff4e6;
+    --text-dark: #2d2d2d;
+    --bg-light: #fefefe;
+    --radius-bubbly: 30px;
+    --shadow-soft: 0 10px 30px rgba(255, 164, 32, 0.15);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-bottom: 80px; /* Space for the fixed footer */
+}
+
+/* Bubbly Card Style */
+.card {
+    border: none;
+    border-radius: var(--radius-bubbly);
+    box-shadow: var(--shadow-soft);
+    background: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Smooth Transitions */
+a, button {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
